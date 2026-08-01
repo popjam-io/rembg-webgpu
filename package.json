@@ -49,7 +49,10 @@
   "homepage": "https://www.rembg.com",
   "bugs": {
     "url": "https://github.com/Remove-Background-ai/rembg-webgpu/issues"
+  },
+  "allowScripts": {
+    "onnxruntime-node@1.21.0": true,
+    "protobufjs@7.5.4": true,
+    "sharp@0.34.5": true
   }
 }
-
-
